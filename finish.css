@@ -1,0 +1,81 @@
+@media screen {
+ :root{--green:#007862;--dark:#103a34;--gray:#496861; background:#f5f9f7}
+ body{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+ .wrap{width:min(1140px,92%)}
+ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+ :focus-visible{outline:3px solid #118f77;outline-offset:3px}
+ .hero{box-shadow:inset 0 0 0 1px #1b946609}
+ .hero .primary{gap:9px;border-radius:30px;box-shadow:0 5px 14px #00685329}
+ .shelf,.librarySummary,.entry,.saveCode,.progressText{display:flex;align-items:center}
+ .shelf,.librarySummary{justify-content:space-between}
+ .shelf{margin:30px 0 14px}
+ .shelf h2{font-size:26px}
+ .progressText,.saveCode{color:var(--green);font-weight:600;gap:6px;font-size:14px}
+ .progressText svg,.saveCode svg{width:17px;height:17px}
+ .shelf+.bar{margin:0;gap:14px}
+ .bar label{margin-left:0;border-radius:12px;min-height:44px}
+ .bar #mode{margin-left:auto;min-height:44px;border-radius:12px;font-size:14px;padding:7px 31px 7px 13px;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 18 18'%3E%3Cpath d='m4 7 5 5 5-5' stroke='%23376358' fill='none' stroke-width='2'/%3E%3C/svg%3E") right 10px center no-repeat}
+ .librarySummary{font-size:13px;color:#56706b;margin:14px 0 12px}
+ .librarySummary span:first-child{font-weight:600}
+ .card,.panel,article{box-shadow:0 4px 14px #10342c08,0 0 0 1px #133f3511}
+ .card .photo img{transition:transform .4s}
+ .card .photo img[src^="data:"]{object-fit:contain;background:linear-gradient(115deg,#edf7f5,#fafcfa)}
+ .card:hover .photo img{transform:scale(1.035)}
+ .card .tags small{color:#55736b}
+ .card .info p{color:#49645e;line-height:1.6}
+ .entry{gap:18px;margin:16px 0;background:#edf8f3;border-radius:16px;padding:14px}
+ .entry strong{font-size:18px}
+ .entry p,.cardTips{font-size:14px;color:#43635d}
+ .saveCode{justify-content:start;margin-top:9px}
+ #homeCode{background:white;border-radius:8px;flex:none}
+ #homeCode svg{display:block;width:148px;height:148px}
+ .close{background:white;z-index:2}
+ .back{color:#006c5b;font-weight:600;border:1px solid #bfdcd3;background:white;padding:7px 14px;border-radius:20px;width:fit-content}
+ .layout .note{font-size:14px}
+ @media(max-width:760px){
+  .bar label{min-width:0;min-height:42px;flex:1;margin-left:0;padding:7px 11px;gap:6px}
+  .bar #mode{min-height:42px;margin:0}
+  .shelf+.bar{gap:10px}
+  .bar .filters{gap:5px;justify-content:start}
+  .bar .filters button{flex:1;font-size:14px;font-weight:600;border-radius:24px;padding:7px 4px}
+  .bar .filters button[aria-pressed="false"]{background:#e6efeb}
+ }
+ @media(max-width:680px){
+  .top{height:60px}
+  .cardsBtn{min-height:38px;background:white;border-radius:24px}
+  .hero{margin-top:12px;height:49vw;padding-left:5%;min-height:168px}
+  .hero p{max-width:68%;font-size:clamp(12px,3.4vw,15px);letter-spacing:0;color:#244b43}
+  .hero h1{font-size:clamp(23px,6.8vw,34px);letter-spacing:0;margin:5px 0}
+  .hero .primary{font-size:14px;min-height:40px;margin-top:14px}
+  nav{box-shadow:0 -4px 24px #0a423008;padding-top:9px}
+  nav a{font-size:13px}
+  nav a.active{font-weight:700}
+  .shelf{margin:20px 0 12px}
+  .shelf h2{font-size:22px}
+  .librarySummary{margin:10px 0}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+  .grid .empty{grid-column:1/-1}
+  .card{border-radius:16px}
+  .card .photo{aspect-ratio:1.55}
+  .card .duration{bottom:6px;right:6px;font-size:12px;gap:3px;padding:2px 6px;border-radius:6px}
+  .card .duration svg{width:13px;height:13px}
+  .card .tags{flex-wrap:wrap;gap:5px;font-size:12px;line-height:1.55}
+  .card .tags small{display:none}
+  .card .info{padding:11px 10px 13px}
+  .card h3{font-size:17px;line-height:1.4;margin:7px 0 3px}
+  .card .grade{padding:1px 6px;font-size:12px}
+  .card .info p{font-size:14px;line-height:1.5}
+  .entry{padding:9px;gap:10px}
+  .entry strong{font-size:15px}
+  #homeCode svg{width:118px;height:118px}
+  .layout p{font-size:15px}
+  .layout .note{font-size:14px}
+ }
+ @media(max-width:355px){
+  .entry{flex-direction:column;text-align:center}
+  .saveCode{justify-content:center}
+  .hero .primary{margin-top:10px}
+  .card .info{padding:9px}
+ }
+ @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition:none!important}}
+}

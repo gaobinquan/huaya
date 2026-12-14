@@ -1,0 +1,22 @@
+﻿svg.bench-art {
+  width:100%; height:auto; display:block; stroke:none; stroke-width:1;
+  stroke-linecap:round; stroke-linejoin:round; fill:none; flex:none;
+  user-select:none; font-family:Arial,"Microsoft YaHei",sans-serif;
+}
+.bench-art [data-cup] {cursor:pointer}
+.bench-art [data-cup]:focus-visible {outline:4px solid #057562}
+@media (prefers-reduced-motion:no-preference) {
+  .bench-art .bench-drop {animation:bench-drop .48s ease-in forwards}
+  .bench-art .bench-bubble {animation:bench-fizz 1.25s linear 2 both}
+  .bench-art .bench-balloon {animation:inflate 2.4s ease-out both}
+}
+@keyframes bench-drop {to {transform:translateY(82px);opacity:0}}
+@keyframes bench-fizz {0%{opacity:0} 24%,76%{opacity:1} 100%{transform:translateY(var(--rise));opacity:0}}
+@keyframes inflate {from{scale:var(--initial)}to{scale:1}}
+@media(prefers-reduced-motion:no-preference){
+ .bench-art .changing{animation:tint .6s .38s backwards}
+}
+@keyframes tint{from{fill:#8e45c2}}
+[data-field="tool"]{cursor:grab;touch-action:none;user-select:none}
+.held{position:fixed;pointer-events:none;padding:6px 12px;transform:translate(-50%,-130%);color:white;background:#007e69;border-radius:20px;z-index:8}
+.bench-art .hovering{filter:drop-shadow(0 0 7px #00a388)}
